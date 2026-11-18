@@ -2,18 +2,19 @@ class_name Combatant
 extends ColorRect
 ## One fighter in a battle: the player or an enemy.
 ## For now it is just a colored rectangle that holds some numbers.
+## Its HP is set by battle.gd, so all balance numbers live in one place.
 
-# @export makes these show up in the Inspector, so you can change them
+# @export makes this show up in the Inspector, so you can rename the fighter
 # in the editor without touching code.
 @export var display_name: String = "Fighter"
-@export var max_hp: int = 20
-@export var attack_power: int = 5
 
-var hp: int
+var max_hp: int = 1
+var hp: int = 1
 
 
-func _ready() -> void:
-	# Every fighter starts the battle at full health.
+func setup(new_max_hp: int) -> void:
+	# Called by battle.gd at the start of a fight. Starts at full health.
+	max_hp = new_max_hp
 	hp = max_hp
 
 
