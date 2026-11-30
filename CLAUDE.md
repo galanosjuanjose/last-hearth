@@ -6,9 +6,8 @@ A 2D dark fantasy pixel-art RPG made in **Godot 4.7** with **GDScript**.
 
 - **Exploration:** The player moves freely through an open world in real time.
 - **Combat start:** A fight begins only when the player attacks an enemy or triggers a fight. Enemies never pull the player into combat on their own just by being nearby, unless a scripted trigger says so.
-- **Combat:** Once started, combat is turn-based.
-  - On the player's turn, the player picks an action.
-  - On the enemy's turn, the player can reduce or avoid damage with **timed blocking and dodging**. Pressing the right input at the right moment matters.
+- **Combat:** The Ashen Vale demo uses real-time attacks, stamina, directional parries and evasive rolls. The original turn-based experiment lives in `scenes/combat/battle_test.tscn`.
+- **Growth:** Successful practice hits, duel hits and parries train the equipped weapon. Each weapon saves its own mastery and unlocks a technique at rank II.
 
 ## Core mechanics
 
@@ -40,12 +39,4 @@ A 2D dark fantasy pixel-art RPG made in **Godot 4.7** with **GDScript**.
 
 ## Current goal
 
-Build a **turn-based battle prototype** using **placeholder shapes**, such as colored rectangles for the player and enemy. No final art yet.
-
-The prototype should show:
-- Player and enemy taking turns.
-- The player choosing actions on their turn, such as attack or use oil.
-- Timed blocking and dodging during the enemy's turn.
-- A simple version of the flame and oil, so their effect on combat can be tested.
-
-Exploration, the open world, and Mercy can come later.
+Playtest the **Ashen Vale training grounds**. Press F5 and choose **Enter the vale**. Walk right from the Hearthfire to try the practice stones, weapon rack, training dummy, Hollow Duelist and Cairn Warden. The title and pause menus include controls. Test reach, recovery, dodge timing and parry openings across all three weapons.

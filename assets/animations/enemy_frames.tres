@@ -1,0 +1,121 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/demon-Files/Spritesheets/demon-attack-no-breath.png" id="1_47a7l"]
+[ext_resource type="Texture2D" path="res://assets/demon-Files/Spritesheets/demon-idle.png" id="2_wpa7a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijo0a"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(0, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0yuu"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(192, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lx1y"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(384, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnwbb"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(576, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rat6q"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(768, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ycse"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(960, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o725"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(1152, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i46uw"]
+atlas = ExtResource("1_47a7l")
+region = Rect2(1344, 0, 192, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j14di"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(0, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xpjuq"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(160, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4afyk"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(320, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ifore"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(480, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shvae"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(640, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dmwk"]
+atlas = ExtResource("2_wpa7a")
+region = Rect2(800, 0, 160, 144)
+margin = Rect2(16, 32, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijo0a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0yuu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5lx1y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tnwbb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rat6q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ycse")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0o725")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i46uw")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j14di")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpjuq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4afyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ifore")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shvae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dmwk")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
